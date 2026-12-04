@@ -1,52 +1,31 @@
-# Jeremias | Software Engineer & SaaS Architect 🚀
+# Jeremias — Desenvolvedor Backend em formação
 
-Desenvolvedor Backend focado na construção de sistemas empresariais de alta complexidade (**ERP/CRM/SaaS**). Atualmente, dedico minha engenharia ao desenvolvimento de soluções modulares para a área de **Recursos Humanos e Departamento Pessoal**, priorizando consistência de dados e escalabilidade.
+Brasília/DF · [LinkedIn](https://www.linkedin.com/in/jeremiascoradoguedes) · [jeremiasfonsecacorado@gmail.com](mailto:jeremiasfonsecacorado@gmail.com)
 
----
+## Sobre
 
-### 🛠️ Core Engineering Stack
-* **Languages & Runtimes:** Python (Core), Node.js, TypeScript.
-* **Data Modeling:** PostgreSQL, Modelagem de Dados Relacionais.
-* **Architecture & Patterns:** Clean Architecture, Modular Design, Git Flow.
-* **Frontend Integration:** HTML5, Modern JavaScript.
+Trabalho com Departamento Pessoal (folha, eSocial, rescisões, férias, FGTS/INSS/IRRF e convenções coletivas) e estou migrando para o desenvolvimento backend. Curso Análise e Desenvolvimento de Sistemas na UNIASSELVI. Meu diferencial é conhecer na prática as regras de DP que estou transformando em software.
 
----
+## Projetos
 
-### 🏗️ Featured Project: HR/Payroll Engine (SaaS-Ready)
-Este é o meu projeto principal, onde aplico conceitos avançados de backend para resolver problemas reais de gestão empresarial.
+### [SudoSys](https://github.com/Jerezincoc/sudo-sys)
+ERP trabalhista e administrativo, em construção, voltado a escritórios de contabilidade e empresas com DP próprio, incluindo relações não CLT.
 
-* **O Problema:** A complexidade de cálculos e regras de negócio em sistemas de Departamento Pessoal (DP).
-* **A Solução:** Um sistema modular desenvolvido em **Python** (v1), projetado para ser agnóstico e escalável.
-* **Fase Atual:** Migração estratégica da arquitetura para **Node.js + TypeScript** visando alta performance e tipagem estrita em ambientes SaaS.
-* **Destaque Técnico:** Implementação de lógica de funções puras para processamento de dados e estruturação de banco de dados relacional.
+- **Stack:** C# / .NET 10, ASP.NET Core, Entity Framework Core, PostgreSQL, xUnit. A interface será em React + TypeScript, com Tauri no desktop.
+- **Estado:** versão 2.0 em desenvolvimento. Pronto: módulo de identidade e permissões, com dados separados por escritório em PostgreSQL e testes de domínio, integração e arquitetura.
 
----
+### [Git Flow Studio](https://github.com/Jerezincoc/git-flow-studio)
+Guia de consulta rápida para comandos de Git, Linux, Windows e shell, com busca, exemplos e soluções para problemas comuns.
 
-### 📈 Roadmap de Evolução Técnica
-Meu foco está em construir sistemas que não apenas funcionem, mas que sejam fáceis de manter e escalar:
+- **Stack:** React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Vitest, Playwright.
+- **Estado:** publicado em [git-flow-studio.vercel.app](https://git-flow-studio.vercel.app).
 
-- [x] **Arquitetura Modular:** Separação de responsabilidades no sistema de DP.
-- [ ] **Data Persistence:** Implementação avançada de PostgreSQL e Migrations.
-- [ ] **Enterprise Patterns:** Aplicação de *Domain-Driven Design (DDD)* e *Clean Architecture*.
-- [ ] **Cloud Native:** Deploy e orquestração de microsserviços para sistemas ERP.
+### Palpite Certo
+Bolão online feito para a Copa do Mundo de 2026.
 
----
-### 🛠️ Tech Stack
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" />
-</div>
+- **Stack:** Next.js, React, TypeScript, Supabase, Zod.
+- **Estado:** publicado em [palpite-certo.vercel.app](https://palpite-certo.vercel.app). Código privado.
 
----
+## Stack
 
-### 🤝 Conexão Profissional
-Estou sempre aberto a discussões técnicas sobre arquitetura de sistemas, desafios de backend e o ecossistema SaaS.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremiascoradoguedes)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeremiasfonsecacorado@gmail.com)
-
----
-*“Software is a great combination between artistry and engineering.”*
+- **Uso:** Python, C#, .NET, ASP.NET Core, Entity Framework Core, PostgreSQL, xUnit, TypeScript, React, Next.js, Vite, Tailwind CSS, Supabase, Git.
